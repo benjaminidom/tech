@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Management Dashboard</title>
+    <link rel="stylesheet" href="bank.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>🏦 MVP Bank</h2>
+        <ul>
+            <li><a href="#">Dashboard</a></li>
+            <li><a href="#">Customers</a></li>
+            <li><a href="#">Accounts</a></li>
+            <li><a href="#">Transactions</a></li>
+            <li><a href="#">Loans</a></li>
+            <li><a href="#">Settings</a></li>
+        </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header>
+            <h1>Bank Management Dashboard</h1>
+            <button class="profile-btn">Admin</button>
+        </header>
+
+        <!-- Stats -->
+        <section class="stats">
+            <div class="card">
+                <h3>Total Customers</h3>
+                <p>12,540</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Accounts</h3>
+                <p>15,220</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Deposits</h3>
+                <p>$5.4M</p>
+            </div>
+
+            <div class="card">
+                <h3>Loans Issued</h3>
+                <p>$1.2M</p>
+            </div>
+        </section>
+
+        <!-- Transactions Table -->
+        <section class="transactions">
+            <h2>Recent Transactions</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Customer</th>
+                        <th>Type</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>#1001</td>
+                        <td>John Doe</td>
+                        <td>Deposit</td>
+                        <td>$500</td>
+                        <td><span class="success">Completed</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>#1002</td>
+                        <td>Mary Smith</td>
+                        <td>Transfer</td>
+                        <td>$850</td>
+                        <td><span class="pending">Pending</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>#1003</td>
+                        <td>David Johnson</td>
+                        <td>Withdrawal</td>
+                        <td>$300</td>
+                        <td><span class="success">Completed</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
